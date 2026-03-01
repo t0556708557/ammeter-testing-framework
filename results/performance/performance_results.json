@@ -1,0 +1,14 @@
+{
+    "greenlee": {
+        "coefficient_of_variation": 1.7057444510266024,
+        "is_stable": false
+    },
+    "entes": {
+        "coefficient_of_variation": 0.7593552793035268,
+        "is_stable": false
+    },
+    "circutor": {
+        "coefficient_of_variation": 0.3007106851282355,
+        "is_stable": false
+    }
+}

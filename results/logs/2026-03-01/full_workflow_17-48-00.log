@@ -1,0 +1,74 @@
+2026-03-01 17:48:00 | INFO | test_full_workflow | Starting full workflow integration test
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Configuration loaded successfully
+2026-03-01 17:48:00 | INFO | test_full_workflow | Detected ammeters: ['greenlee', 'entes', 'circutor']
+2026-03-01 17:48:00 | INFO | test_full_workflow | Starting sampling phase
+2026-03-01 17:48:00 | INFO | test_full_workflow | Sampling started for greenlee
+2026-03-01 17:48:00 | INFO | test_full_workflow | Initializing SamplingEngine for greenlee
+2026-03-01 17:48:00 | INFO | test_full_workflow | SamplingEngine initialized with 5 measurements, time step: 0.100s
+2026-03-01 17:48:00 | INFO | test_full_workflow | Starting measurement run
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 1/5: 0.04624434765599162
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 2/5: 0.05774917522600134
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 3/5: 0.12907917545764427
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 4/5: 0.3171935752678436
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 5/5: 0.3192702601606252
+2026-03-01 17:48:00 | INFO | test_full_workflow | Measurement run completed
+2026-03-01 17:48:00 | INFO | test_full_workflow | Sampling completed for greenlee
+2026-03-01 17:48:00 | INFO | test_full_workflow | Sampling started for entes
+2026-03-01 17:48:00 | INFO | test_full_workflow | Initializing SamplingEngine for entes
+2026-03-01 17:48:00 | INFO | test_full_workflow | SamplingEngine initialized with 5 measurements, time step: 0.100s
+2026-03-01 17:48:00 | INFO | test_full_workflow | Starting measurement run
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 1/5: 41.223541060118585
+2026-03-01 17:48:00 | DEBUG | test_full_workflow | Measurement 2/5: 85.80034569931962
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 3/5: 16.74332320675589
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 4/5: 70.42833223913246
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 5/5: 73.2127867280973
+2026-03-01 17:48:01 | INFO | test_full_workflow | Measurement run completed
+2026-03-01 17:48:01 | INFO | test_full_workflow | Sampling completed for entes
+2026-03-01 17:48:01 | INFO | test_full_workflow | Sampling started for circutor
+2026-03-01 17:48:01 | INFO | test_full_workflow | Initializing SamplingEngine for circutor
+2026-03-01 17:48:01 | INFO | test_full_workflow | SamplingEngine initialized with 5 measurements, time step: 0.100s
+2026-03-01 17:48:01 | INFO | test_full_workflow | Starting measurement run
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 1/5: 0.00936819392359643
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 2/5: 0.05707226991022688
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 3/5: 0.05664719028657002
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 4/5: 0.02983990224719643
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Measurement 5/5: 0.008207952384639705
+2026-03-01 17:48:01 | INFO | test_full_workflow | Measurement run completed
+2026-03-01 17:48:01 | INFO | test_full_workflow | Sampling completed for circutor
+2026-03-01 17:48:01 | INFO | test_full_workflow | Starting analysis phase
+2026-03-01 17:48:01 | INFO | test_full_workflow | Analysis completed: {'mean': 0.1739073067536212, 'median': 0.12907917545764427, 'std': 0.135518861204794, 'min': 0.04624434765599162, 'max': 0.3192702601606252}
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Analysis completed for greenlee
+2026-03-01 17:48:01 | INFO | test_full_workflow | Analysis completed: {'mean': 57.48166578668477, 'median': 70.42833223913246, 'std': 28.02218382854368, 'min': 16.74332320675589, 'max': 85.80034569931962}
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Analysis completed for entes
+2026-03-01 17:48:01 | INFO | test_full_workflow | Analysis completed: {'mean': 0.032227101750445894, 'median': 0.02983990224719643, 'std': 0.024076809536157182, 'min': 0.008207952384639705, 'max': 0.05707226991022688}
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | Analysis completed for circutor
+2026-03-01 17:48:01 | INFO | test_full_workflow | Saving results
+2026-03-01 17:48:01 | INFO | test_full_workflow | ResultManager initialized, base dir: results
+2026-03-01 17:48:01 | INFO | test_full_workflow | Results saved for greenlee at results\statistic\2026-03-01\greenlee\17-48-01.json
+2026-03-01 17:48:01 | INFO | test_full_workflow | Results saved for entes at results\statistic\2026-03-01\entes\17-48-01.json
+2026-03-01 17:48:01 | INFO | test_full_workflow | Results saved for circutor at results\statistic\2026-03-01\circutor\17-48-01.json
+2026-03-01 17:48:01 | INFO | test_full_workflow | loaded 100 history records
+2026-03-01 17:48:01 | INFO | test_full_workflow | Difference from previous run: {'mean_diff': 57.30775847993115, 'median_diff': 70.29925306367481, 'std_diff': 27.886664967338888, 'min_diff': 16.697078859099896, 'max_diff': 85.481075439159}
+2026-03-01 17:48:01 | INFO | test_full_workflow | Starting accuracy assessment
+2026-03-01 17:48:01 | INFO | test_full_workflow | Starting accuracy comparison
+2026-03-01 17:48:01 | INFO | test_full_workflow | Accuracy comparison completed
+2026-03-01 17:48:01 | INFO | test_full_workflow | Calculating relative accuracy
+2026-03-01 17:48:01 | INFO | test_full_workflow | Accuracy assessment completed
+2026-03-01 17:48:01 | INFO | test_full_workflow | Starting performance consistency evaluation
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | greenlee: CV=0.7793, Stable=False
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | entes: CV=0.4875, Stable=False
+2026-03-01 17:48:01 | DEBUG | test_full_workflow | circutor: CV=0.7471, Stable=False
+2026-03-01 17:48:01 | INFO | test_full_workflow | Performance consistency evaluation completed
+2026-03-01 17:48:01 | INFO | test_full_workflow | Performance results saved at results/performance\performance_results.json
+2026-03-01 17:48:01 | INFO | test_full_workflow | Starting data visualization
+2026-03-01 17:48:02 | DEBUG | test_full_workflow |   Line plot saved results/visualization\measurement_plot_greenlee.png
+2026-03-01 17:48:02 | DEBUG | test_full_workflow |   Distribution plot saved results/visualization\distribution_plot_greenlee.png
+2026-03-01 17:48:02 | DEBUG | test_full_workflow |   Line plot saved results/visualization\measurement_plot_entes.png
+2026-03-01 17:48:02 | DEBUG | test_full_workflow |   Distribution plot saved results/visualization\distribution_plot_entes.png
+2026-03-01 17:48:02 | DEBUG | test_full_workflow |   Line plot saved results/visualization\measurement_plot_circutor.png
+2026-03-01 17:48:02 | DEBUG | test_full_workflow |   Distribution plot saved results/visualization\distribution_plot_circutor.png
+2026-03-01 17:48:02 | INFO | test_full_workflow | Visualization complete
+2026-03-01 17:48:02 | DEBUG | test_full_workflow | greenlee stats: {'mean': 0.1739073067536212, 'std': 0.135518861204794, 'min': 0.04624434765599162, 'max': 0.3192702601606252}
+2026-03-01 17:48:02 | DEBUG | test_full_workflow | entes stats: {'mean': 57.48166578668477, 'std': 28.02218382854368, 'min': 16.74332320675589, 'max': 85.80034569931962}
+2026-03-01 17:48:02 | DEBUG | test_full_workflow | circutor stats: {'mean': 0.032227101750445894, 'std': 0.024076809536157182, 'min': 0.008207952384639705, 'max': 0.05707226991022688}
+2026-03-01 17:48:02 | INFO | test_full_workflow | Integration test finished successfully
