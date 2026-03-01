@@ -38,6 +38,7 @@ project_root/
 └── results/                         # Auto-created on first run
     ├── logs/
     ├── visualization/
+    ├── statistic/
     └── performance/
 ```
 
@@ -126,7 +127,7 @@ After each run, results are saved automatically under `results/`:
 
 ```
 results/
-├── YYYY-MM-DD/
+├── statistic/YYYY-MM-DD/
 │   ├── greenlee/HH-MM-SS.json
 │   ├── entes/HH-MM-SS.json
 │   └── circutor/HH-MM-SS.json
@@ -195,3 +196,4 @@ pip install pyyaml matplotlib pytest
 - **Single logger per workflow**: The full integration test uses one `TestLogger` instance passed across all modules, so all steps appear in a single log file.
 - **Graceful error handling**: `None` values from failed measurements are filtered before analysis, with warnings logged.
 - **Bonus features implemented**: visualization (PNG plots), performance consistency (coefficient of variation), and cross-ammeter accuracy comparison.
+
